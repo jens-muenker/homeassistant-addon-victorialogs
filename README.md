@@ -7,6 +7,12 @@
 [![Website](https://img.shields.io/website?url=http%3A%2F%2Fvictoriametrics.community%2F&up_message=VictoriaMetrics.Community&up_color=e94600&down_message=VictoriaMetrics.Community&down_color=ff0000&link=https%3A%2F%2Fvictoriametrics.community%2F)](https://victoriametrics.community/) [![Latest Release](https://img.shields.io/github/v/tag/VictoriaMetrics-Community/homeassistant-addon-victorialogs?style=flat-square&color=661d76)](https://github.com/VictoriaMetrics-Community/homeassistant-addon-victorialogs/releases/latest)
 [![GitHub license](https://img.shields.io/github/license/VictoriaMetrics/VictoriaMetrics.svg)](https://github.com/VictoriaMetrics-Community/homeassistant-addon-victoriametrics/blob/main/LICENSE) [![Slack](https://img.shields.io/badge/join%20slack-%23victoriametrics-brightgreen.svg)](https://slack.victoriametrics.com/) [![Twitter Follow](https://img.shields.io/twitter/follow/VictoriaMetrics?style=social)](https://x.com/VictoriaMetrics) [![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/VictoriaMetrics?style=social)](https://www.reddit.com/r/VictoriaMetrics/) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat-squeare&logo=telegram&logoColor=white)](https://t.me/VictoriaMetrics_en)
 
+> [!NOTE]
+> This is a fork of [VictoriaMetrics-Community/homeassistant-addon-victorialogs](https://github.com/VictoriaMetrics-Community/homeassistant-addon-victorialogs).
+> It ships a newer VictoriaLogs version (v1.56.0) than the original, because the Grafana VictoriaLogs datasource requires v1.54.0 or newer.
+
+[![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fjens-muenker%2Fhomeassistant-addon-victorialogs)
+
 [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/) is [open source](https://github.com/VictoriaMetrics/VictoriaMetrics/tree/master/app/victoria-logs) user-friendly database for logs from [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/).
 
 This add-on makes it easy to run a VictoriaLogs on Home Assistant OS on ARM64 systems like Raspberry Pi 4 or AMD64.
@@ -29,8 +35,9 @@ This add-on makes it easy to run a VictoriaLogs on Home Assistant OS on ARM64 sy
 
 ## Installation and configuration
 
-1. Add the repository. (Quick link: [![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FVictoriaMetrics-Community%2Fhomeassistant-addon-victorialogs) )
-    * **Add the repository** (click 3 dots on the top right of the screen). Repository URL: *https://github.com/VictoriaMetrics-Community/homeassistant-addon-victorialogs*
+1. Add the repository. (Quick link: [![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fjens-muenker%2Fhomeassistant-addon-victorialogs) )
+    * **Add the repository** (click 3 dots on the top right of the screen). Repository URL: *https://github.com/jens-muenker/homeassistant-addon-victorialogs*
+    * Remove the original community repository first if you have it, and uninstall its VictoriaLogs add-on. Data in `/share/victoria-logs-data` is kept.
     * Refresh/reload your browser tab/window
 
 2. **Install** the add-on:

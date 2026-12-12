@@ -4,6 +4,12 @@
 
 # Home Assistant Add-on VictoriaLogs Database for logs
 
+> [!NOTE]
+> This is a fork of [VictoriaMetrics-Community/homeassistant-addon-victorialogs](https://github.com/VictoriaMetrics-Community/homeassistant-addon-victorialogs).
+> It ships a newer VictoriaLogs version (v1.56.0) than the original, because the Grafana VictoriaLogs datasource requires v1.54.0 or newer.
+
+[![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fjens-muenker%2Fhomeassistant-addon-victorialogs)
+
 [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/) is [open source](https://github.com/VictoriaMetrics/VictoriaMetrics/tree/master/app/victoria-logs) user-friendly database for logs from [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/).
 
 This add-on makes it easy to run a VictoriaLogs on Home Assistant OS on ARM64 systems like Raspberry Pi 4 or AMD64.
@@ -26,8 +32,8 @@ This add-on makes it easy to run a VictoriaLogs on Home Assistant OS on ARM64 sy
 
 ## Installation and configuration
 
-1. Add the reposity. (Quick link: [![Open your Home Assistant instance and show the Supervisor add-on store.](https://my.home-assistant.io/badges/supervisor_store.svg)](https://my.home-assistant.io/redirect/supervisor_store/) )
-    * **Add the reposity** (click 3 dots on the top right of the screen). Reposity URL: *https://github.com/denisgolius/homeassistant-addon-victorialogs*
+1. Add the repository. (Quick link: [![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fjens-muenker%2Fhomeassistant-addon-victorialogs) )
+    * **Add the repository** (click 3 dots on the top right of the screen). Repository URL: *https://github.com/jens-muenker/homeassistant-addon-victorialogs*
     * Refresh/reload your browser tab/window
 
 2. **Install** the add-on:
